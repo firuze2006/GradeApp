@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GradeApp.Business/GradeApp.Business.csproj" Id="4fbf156a-6b5c-4f93-99cd-95f7bb2c04ae" />
+  <Project Path="GradeApp.DataAccess/GradeApp.DataAccess.csproj" Id="6eec8789-48dd-4427-a9a2-7298a42ebd63" />
+  <Project Path="GradeApp.Entities/GradeApp.Entities.csproj" Id="82494b85-0431-41ca-8fee-66d407764955" />
+  <Project Path="GradeApp.UI/GradeApp.UI.csproj" Id="5c95e745-5a57-4c82-ad6b-551e0553e8bb" />
+</Solution>
